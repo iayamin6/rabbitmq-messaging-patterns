@@ -1,0 +1,8 @@
+
+from connection import get_connection
+
+connection = get_connection()
+
+print("Connected to RabbitMQ successfully!")
+
+connection.close()
